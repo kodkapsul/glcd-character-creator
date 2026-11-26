@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<title>LCD Custom Character Generator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="online character designer for Liquid Crystal Display (LCD, SSD1306Ascii) and create code for arduino.">
+<meta name="keywords" content="lcd, lcd custom character, lcd character generator, SSD1306Ascii Custom Character Generator">
+<link rel="stylesheet" href="css/prism.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+<article class="content">
+  <h1>LCD Custom Character Generator</h1>
+  <h2>Support character lcd, SSD1306Ascii and create code for Arduino.</h2>
+  <div class="main-box">
+    <div class="box-char-pic">
+      <div class="box-char green"></div>
+      <div class="btn-group">
+        <button type="button" id="clear">Clear</button>
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        <button type="button" id="invert">Invert</button>
+      </div>
+      <strong>Link</strong>
+      <ul class="link-list">
+        <li><a href="img/ArduinoUnoR3LCD.png" target="_blank">Arduino LCD Circuit</a></li>
+        <li><a href="img/ArduinoUnoR3LCDI2C.png" target="_blank">Arduino LCD I2C Circuit</a></li>
+        <li><a href="https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library" target="_blank">Arduino LCD I2C library</a></li>
+      </ul>
+    </div>
+    <div class="config">
+      <form action="">
+        <div class="inline">
+          <strong>Color</strong>
+          <label><input type="radio" id="color" name="color" value="green" checked> Green</label>
+          <label><input type="radio" id="color" name="color" value="blue"> Blue</label>
+        </div>
+        <div class="inline">
+          <strong>Microcontroller</strong>
+          <label><input type="radio" id="mcu" name="mcu" value="Arduino" checked> Arduino</label>
+        </div>
+        <div class="inline">
+          <strong>Interfacing</strong>
+          <label><input type="radio" id="interfacing" name="interfacing" value="parallel" checked> Parallel</label>
+          <label><input type="radio" id="interfacing" name="interfacing" value="i2c"> I2C</label>
+        </div>
+        <div class="inline">
+          <strong>Data Type</strong>
+          <label><input type="radio" id="datatype" name="datatype" value="bin" checked> Binary</label>
+          <label><input type="radio" id="datatype" name="datatype" value="hex"> Hex</label>
+        </div>
+        <div class="inline">
+          <strong>Orientation</strong>
+          <label><input type="radio" id="orientation-horizontal" name="orientation" value="horizontal" checked> Horizontal</label>
+          <label><input type="radio" id="orientation-vertical" name="orientation" value="vertical"> Vertical</label>
+        </div>
+        <div class="inline">
+          <strong>Character Size</strong>
+          <label><input type="radio" id="size-5x8" name="size" value="5x8" checked> 5x8</label>
+          <label><input type="radio" id="size-8x8" name="size" value="8x8"> 8x8</label>
+        </div>
+        <div class="inline">
+          <strong>Code</strong>
+        </div>
+        <div class="inline">
+          <pre><code class="language-cpp" id="code-box"></code></pre>
+        </div>
+      </form>
+    </div>
+  </div>
+</article>
+<footer>
+  Enchanced comminity version with 8x8 & SSD1306Ascii vertical byte support <a href="http://www.bataryum.tr/" target="_blank">Bataryum</a>
+</footer>
+
+<script src="js/jquery-1.11.3.min.js"></script>
+<script src="js/prism.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
